@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>radio.exe</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <fieldset class="terminal">
+      <legend class="main-label">radio stream</legend>
+
+      <!-- КОНТЕЙНЕР ДЛЯ ДОЖДЯ ИЗ СИМВОЛОВ -->
+      <div class="menacing-container" id="menacing-container"></div>
+
+      <img id="gif" src="vadim.gif" alt="visualizer" />
+
+      <!-- БЛОК С ТРЕКОМ -->
+      <div class="tui-box">
+        <span class="tui-label">now playing</span>
+        <div class="now-playing">
+          <div id="title" class="text">INITIALIZING...</div>
+          <div id="artist" class="text sub">stand: ---</div>
+        </div>
+      </div>
+
+      <!-- БЛОК С УПРАВЛЕНИЕМ -->
+      <div class="tui-box">
+        <span class="tui-label">controls</span>
+        <div class="controls-wrapper">
+          <div class="progress-container">
+            <span id="time" class="time">0:00 / 0:00</span>
+            <div id="progress" class="progress-bar"></div>
+          </div>
+          <button id="play-btn" class="cmd-btn">▶ PLAY</button>
+        </div>
+      </div>
+
+      <!-- СКРЫТЫЙ ЗВУК ZA WARUDO -->
+      <audio id="za-sound" src="za-warudo.mp3"></audio>
+      <audio id="player"></audio>
+    </fieldset>
+
+    <script src="script.js"></script>
+  </body>
+</html>
